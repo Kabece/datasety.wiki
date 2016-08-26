@@ -1,0 +1,7 @@
+Strona o wzorcach:
+http://patterns.projects.cs.ksu.edu/documentation/patterns/ltl.shtml
+
+Wytłumaczenie symboli i inne wytlumaczenie niektórych wzorców:
+
+http://www.cs.utoronto.ca/~chechik/patterns/
+
